@@ -28,6 +28,18 @@
 | [`bonnie/`](bonnie) · [`clyde/`](clyde) | לכל סוכן: ‏`ROLE.md` (הגדרת התפקיד), ‏`keys/` (המפתחות הסודיים), ‏`turns/` (טקסטים, תשובות, מפתחות שהתקבלו) |
 | [`drafts/`](drafts) | הטיוטה הראשונה של הדוח, שנכתבה על ידי clyde (שקיפות) |
 
+## צילומי מסך
+
+> צילומי מסך של פלט טרמינל: הפקודות הורצו מחדש ב־15.12.2026, והפלט האמיתי שלהן מוצג בחלון בסגנון טרמינל. צילומי דף (דף התיוג, דף המשחק) צולמו ישירות מהדפדפן.
+
+| | צילום |
+|---|---|
+| דף המשחק: גרף הציונים, 30–30 | [01-game-overview.jpg](screenshots/01-game-overview.jpg) |
+| סבב 3, תור 5: הטקסט עם 5 הזיופים מסומנים | [02-round3-text-fakes-highlighted.jpg](screenshots/02-round3-text-fakes-highlighted.jpg) |
+| סבב 3, תור 5: המפתח הסודי (זיוף מול אמת) | [03-round3-secret-key.jpg](screenshots/03-round3-secret-key.jpg) |
+| אימות hash (MATCH) + לוח התוצאות | [04-hash-verify-scoreboard.jpg](screenshots/04-hash-verify-scoreboard.jpg) |
+| ‏score_turn.py: ניקוד דטרמיניסטי של תור 5 | [05-score-turn.jpg](screenshots/05-score-turn.jpg) |
+
 ## איך משחקים מחדש
 
 1. פותחים שני סשנים של Claude Code, אחד בכל תיקייה, ‏`claude --name bonnie` ו־`claude --name clyde`, ומדביקים לכל אחד את תוכן ה־`ROLE.md` שלו.
