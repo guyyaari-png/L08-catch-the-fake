@@ -13,7 +13,7 @@
 
 | | |
 |---|---|
-| שחקנים | שני סשנים נפרדים של Claude Code: ‏`bonnie` ו־`clyde`, כל אחד בתיקייה משלו ([`bonnie/`](bonnie), [`clyde/`](clyde)), עם הגדרת תפקיד ב־`ROLE.md` |
+| שחקנים | שני סשנים נפרדים של Claude Code: ‏`bonnie` ו־`clyde`, כל אחד בתיקייה משלו ([`agent-a/`](agent-a) = bonnie, [`agent-b/`](agent-b) = clyde), עם הגדרת תפקיד ב־`ROLE.md` |
 | תקשורת | **עמיתים (Peer):** ‏`ListAgents` למציאת היריב, ‏`SendMessage` לכל הודעה. אני השופט האנושי: פתחתי סבבים ובחרתי נושאים |
 | חוקים | [`RULES.md`](RULES.md): 3 סבבים × 2 תורות, ‏N = 1, 3, 5, הוגנות וערעור לאדם |
 | מנעול | [`tools/keyhash.py`](tools/keyhash.py): ‏SHA-256 של המפתח נשלח **לפני** הטקסט, והבלש מאמת אותו אחרי הניקוד |

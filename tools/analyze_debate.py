@@ -4,7 +4,7 @@
 # ///
 """analyze_debate.py - after the 6 turns: who catches what, and when does the detector break?
 
-Reads scoreboard.csv + bonnie|clyde/keys/rR-<name>.json + bonnie|clyde/turns/rR-<name>-answer.json and writes
+Reads scoreboard.csv + agent-a|agent-b/keys/rR-<name>.json + agent-a|agent-b/turns/rR-<name>-answer.json and writes
 debate.png and debate-tables.md (score per turn, precision/recall per agent per round,
 catch rate per fake type). Paste the tables into debate.md and answer the reflection questions.
 

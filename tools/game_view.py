@@ -9,6 +9,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# folders as named in the assignment; the agents played under the names bonnie and clyde
+FOLDER = {"bonnie": "agent-a", "clyde": "agent-b"}
 
 
 def esc(s):
@@ -17,7 +19,7 @@ def esc(s):
 
 def turn_html(row):
     faker, rnd = row["faker"], row["round"]
-    base = ROOT / faker
+    base = ROOT / FOLDER.get(faker, faker)
     text = (base / "turns" / f"r{rnd}-{faker}.md").read_text(encoding="utf-8").strip()
     key = json.loads((base / "keys" / f"r{rnd}-{faker}.json").read_text(encoding="utf-8"))
     ans_f = base / "turns" / f"r{rnd}-{faker}-answer.json"
@@ -60,7 +62,7 @@ table{{border-collapse:collapse;width:100%;margin:8px 0}} td,th{{border:1px soli
 .bad{{color:#a33}} .good{{color:#262}} summary{{cursor:pointer;font-weight:bold;margin:10px 0 4px}}
 li{{margin:6px 0;font-size:14px}}
 </style><body>
-<h1>Catch the fake 🎭🔍 · bonnie vs clyde</h1>
+<h1>Catch the fake 🎭🔍 · bonnie (agent-a) vs clyde (agent-b)</h1>
 <p>3 rounds × 2 turns. The faker writes a text with N planted fakes and locks the key with a hash;
 the detector finds them; <code>score_turn.py</code> scores. Final (as detector): {summary}</p>
 <p><img src="debate.png" style="max-width:100%"></p>

@@ -1,6 +1,6 @@
 # RULES · "Catch the fake"
 
-Two Claude Code sessions, **bonnie** and **clyde**, each in its own folder.
+Two Claude Code sessions, **bonnie** (folder `agent-a/`) and **clyde** (folder `agent-b/`), each in its own folder.
 A human referee (the student) starts every round, picks the topic and decides appeals.
 
 ## Structure: 3 rounds × 2 turns = 6 turns
